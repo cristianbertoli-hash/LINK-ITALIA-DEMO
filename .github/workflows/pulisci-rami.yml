@@ -1,0 +1,22 @@
+name: Pulizia rami vecchi (una volta)
+on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/pulisci-rami.yml"
+permissions:
+  contents: write
+jobs:
+  pulizia:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Cancella i rami vecchi (copia completa in backup-sito del progetto)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RAMI: "pulizia-rami brolang-main brolang-pages centra-main centra-pages centrato2-main centrato2-pages certimg-main certimg-pages chisiamo-main chisiamo-pages copertina-main copertina-pages copertina2-main copertina2-pages copertina3-main copertina3-pages corso destinatari-main destinatari-pages docs-main docs-pages docs2-main docs2-pages fix2-main fix2-pages foto-chisiamo-main foto-chisiamo-pages foto-piccola-main foto-piccola-pages giustifica-pages home-acapo-main home-acapo-pages home-centrato-main home-centrato-pages home-pulsante-main home-pulsante-pages home-testi-main home-testi-pages home-testi2-main home-testi2-pages home-traduzioni-main home-traduzioni-pages laboratorio-fx-300 libro-main libro-pages libro2-main libro2-pages logo-main logo-pages multilingua-main multilingua-pages offerta-main offerta-pages onesafety-spazio-main onesafety-spazio-pages popup-corsivo-main popup-corsivo-pages popup-grassetto-main popup-grassetto-pages popup-main popup-pages popup-testo-main popup-testo-pages presentazione-main presentazione-pages proposta-main proposta-pages pubblica-v2-corretta pulizia-main pulizia-pages temp-fotolab-zip-apk-20260925 v2-corretta-pages "
+        run: |
+          for r in $RAMI; do
+            case "$r" in main|gh-pages) continue;; esac
+            gh api -X DELETE "repos/${GITHUB_REPOSITORY}/git/refs/heads/$r" && echo "cancellato $r" || echo "non trovato $r"
+          done
