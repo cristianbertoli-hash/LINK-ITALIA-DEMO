@@ -312,5 +312,13 @@
  "gv09": "Stäng",
  "gv10": "Titta på videon",
  "gv11": "Videon kan inte spelas upp på den här sidan.",
- "pv01": "<strong>YouTube-videor.</strong> Sidan Galleri visar videor som finns på YouTube (Google Ireland Limited) i läget för förbättrad integritet (youtube-nocookie.com). Videornas förhandsgranskningsbilder hämtas från YouTubes servrar; själva videon laddas först när du trycker på spela upp, och från och med då kan YouTube använda cookies och samla in uppgifter enligt sin egen integritetspolicy: <a href=\"https://policies.google.com/privacy\" rel=\"noopener noreferrer\" target=\"_blank\">policies.google.com/privacy</a>."
+ "pv01": "<strong>YouTube-videor.</strong> Sidan Galleri visar videor som finns på YouTube (Google Ireland Limited) i läget för förbättrad integritet (youtube-nocookie.com). Videornas förhandsgranskningsbilder hämtas från YouTubes servrar; själva videon laddas först när du trycker på spela upp, och från och med då kan YouTube använda cookies och samla in uppgifter enligt sin egen integritetspolicy: <a href=\"https://policies.google.com/privacy\" rel=\"noopener noreferrer\" target=\"_blank\">policies.google.com/privacy</a>.",
+ "rc01": "Utmärkelser",
+ "rc02": "Premio Pegaso Donna för djur och miljö",
+ "rc03": "Lecce, 18 maj 2019 · första upplagan",
+ "rc04": "Överlämnat till Francesca Sorcinelli under den tredje upplagan av Premio Pegaso per l'Ambiente, anordnad av ATA-PC Lecce under beskydd av regionen Apulien, provinsen och kommunen Lecce.",
+ "rc05": "Se affischen",
+ "rc06": "Se videon",
+ "rc07": "Affisch för Premio Pegaso per l'Ambiente 2019",
+ "rc08": "Stäng"
 }
