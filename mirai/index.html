@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#0e1330">
+<title>Mirai · atelier di siti web</title>
+<meta name="description" content="Mirai, atelier celeste di siti web: pagine eleganti, chiare e cucite su misura.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230e1330'/%3E%3Cpath d='M16 5l2.2 8.8L27 16l-8.8 2.2L16 27l-2.2-8.8L5 16l8.8-2.2z' fill='%23e6c98f'/%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"Italiana";src:url(fonts/italiana-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant-garamond-latin-400-italic.woff2) format("woff2");font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2");font-weight:500;font-style:italic;font-display:swap}
+@font-face{font-family:"Jost";src:url(fonts/jost-latin-300-normal.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:"Jost";src:url(fonts/jost-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+:root{
+  --notte:#0e1330;--notte2:#161c44;--velluto:#232a5c;
+  --oro:#e6c98f;--oro2:#c9a961;--luna:#f4efe4;--nebbia:#aab0d4;
+  --serif:"Cormorant Garamond",Georgia,"Times New Roman",serif;
+  --display:"Italiana","Cormorant Garamond",Georgia,serif;
+  --sans:"Jost",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;background:var(--notte)}
+body{font-family:var(--serif);font-size:1.25rem;line-height:1.6;color:var(--luna);
+  background:var(--notte) radial-gradient(ellipse 120% 100% at 50% 0%,#2b3474 0%,var(--notte2) 45%,var(--notte) 100%) no-repeat top/100% 110vh;
+  min-height:100vh;overflow-x:hidden}
+a{color:var(--oro);text-decoration:none}
+a:hover{color:var(--luna)}
+:focus-visible{outline:1px solid var(--oro);outline-offset:4px}
+.cielo{position:fixed;inset:0;pointer-events:none;z-index:0}
+.cielo i{position:absolute;width:2px;height:2px;border-radius:50%;background:var(--luna);opacity:.5;animation:brilla 5s ease-in-out infinite}
+@keyframes brilla{0%,100%{opacity:.15}50%{opacity:.85}}
+@media (prefers-reduced-motion:reduce){.cielo i{animation:none}html{scroll-behavior:auto}}
+main,header,footer{position:relative;z-index:1}
+.wrap{width:min(1080px,90vw);margin:0 auto}
+.etichetta{font-family:var(--sans);font-weight:400;font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--oro)}
+nav{display:flex;justify-content:space-between;align-items:center;padding:1.6rem 0}
+.marchio{font-family:var(--display);font-size:1.6rem;letter-spacing:.18em;color:var(--luna)}
+.marchio span{color:var(--oro)}
+nav ul{list-style:none;display:flex;gap:2rem}
+nav ul a{font-family:var(--sans);font-weight:300;font-size:.8rem;letter-spacing:.2em;text-transform:uppercase;color:var(--nebbia)}
+nav ul a:hover{color:var(--oro)}
+.hero{min-height:82vh;display:grid;place-items:center;text-align:center;padding:4rem 0 6rem}
+.stella{width:46px;height:46px;margin:0 auto 2rem;color:var(--oro)}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(4.5rem,15vw,10rem);line-height:.9;letter-spacing:.12em;margin:1.2rem 0 1.6rem;padding-left:.12em}
+.hero .kanji{font-family:var(--sans);font-weight:300;font-size:.85rem;letter-spacing:.6em;color:var(--nebbia)}
+.hero p.motto{font-style:italic;font-size:clamp(1.35rem,2.6vw,1.8rem);max-width:34ch;margin:0 auto;color:var(--luna)}
+.filo{width:1px;height:70px;margin:3rem auto 0;background:linear-gradient(var(--oro),transparent)}
+section{padding:6rem 0;border-top:1px solid rgba(230,201,143,.14)}
+.titolo{text-align:center;margin-bottom:3.5rem}
+.titolo h2{font-family:var(--display);font-weight:400;font-size:clamp(2.2rem,5vw,3.4rem);letter-spacing:.06em;margin-top:.8rem}
+.racconto{max-width:40rem;margin:0 auto;text-align:center}
+.racconto p+p{margin-top:1.2rem}
+.racconto .capolettera::first-letter{font-family:var(--display);float:left;font-size:4.2rem;line-height:.8;padding:.35rem .6rem 0 0;color:var(--oro)}
+.racconto .capolettera{text-align:left}
+.segnaposto{display:inline-block;margin-top:2rem;font-family:var(--sans);font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;color:var(--nebbia);border:1px dashed rgba(170,176,212,.45);padding:.45rem .9rem;border-radius:2px}
+.costellazioni{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.6rem}
+.carta{position:relative;padding:2.4rem 2rem 2.2rem;background:linear-gradient(160deg,rgba(35,42,92,.75),rgba(14,19,48,.6));border:1px solid rgba(230,201,143,.22);border-radius:2px}
+.carta::before{content:"";position:absolute;inset:7px;border:1px solid rgba(230,201,143,.08);pointer-events:none}
+.carta .num{font-family:var(--display);font-size:2.4rem;color:var(--oro);line-height:1}
+.carta h3{font-family:var(--serif);font-weight:500;font-size:1.6rem;margin:.8rem 0 .5rem}
+.carta p{font-size:1.12rem;color:#d9d6e6}
+.opera{display:grid;grid-template-columns:1.1fr 1fr;gap:3rem;align-items:center}
+.opera .cornice{aspect-ratio:4/3;border:1px solid rgba(230,201,143,.35);padding:10px;background:rgba(14,19,48,.5)}
+.opera .cornice div{width:100%;height:100%;display:grid;place-items:center;text-align:center;background:linear-gradient(135deg,#fbf9f4 0%,#efe8d8 100%);color:#52613f;font-family:var(--serif);font-size:1.5rem;font-weight:500;letter-spacing:.04em;padding:1rem}
+.opera .cornice small{display:block;font-family:var(--sans);font-size:.7rem;letter-spacing:.25em;color:#ae8531;margin-top:.6rem}
+.opera h3{font-family:var(--display);font-weight:400;font-size:2.3rem;margin:.6rem 0 1rem}
+.opera p{color:#d9d6e6}
+.bottone{display:inline-flex;align-items:center;gap:.7rem;margin-top:1.8rem;font-family:var(--sans);font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;color:var(--notte);background:var(--oro);padding:.95rem 1.6rem;border-radius:1px;transition:background .3s}
+.bottone:hover{background:var(--luna);color:var(--notte)}
+.bottone.vuoto{background:transparent;color:var(--oro);border:1px solid var(--oro)}
+.bottone.vuoto:hover{background:var(--oro);color:var(--notte)}
+.contatti{text-align:center}
+.contatti p{max-width:32rem;margin:0 auto;font-style:italic;font-size:1.45rem}
+footer{padding:3rem 0 3.5rem;text-align:center;border-top:1px solid rgba(230,201,143,.14)}
+footer p{font-family:var(--sans);font-weight:300;font-size:.75rem;letter-spacing:.2em;text-transform:uppercase;color:var(--nebbia)}
+footer .marchio{display:block;margin-bottom:.8rem;font-size:1.3rem}
+@media (max-width:760px){
+  nav ul{gap:1.1rem}
+  nav ul li:nth-child(2){display:none}
+  .opera{grid-template-columns:1fr}
+  section{padding:4.5rem 0}
+  .racconto .capolettera{text-align:left}
+}
+</style>
+</head>
+<body>
+<div class="cielo" aria-hidden="true"></div>
+
+<header class="wrap">
+  <nav aria-label="Menu principale">
+    <a class="marchio" href="#">MIR<span>A</span>I</a>
+    <ul>
+      <li><a href="#atelier">Atelier</a></li>
+      <li><a href="#metodo">Metodo</a></li>
+      <li><a href="#opere">Lavori</a></li>
+      <li><a href="#contatti">Contatti</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+  <div class="hero wrap">
+    <div>
+      <svg class="stella" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 2l3.6 18.4L46 24l-18.4 3.6L24 46l-3.6-18.4L2 24l18.4-3.6z" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="24" cy="24" r="2.2" fill="currentColor"/></svg>
+      <div class="etichetta">Atelier celeste di siti web</div>
+      <h1>Mirai</h1>
+      <div class="kanji" lang="ja">未 来</div>
+      <p class="motto" style="margin-top:2rem">Siti che raccontano una storia, cuciti a mano come un abito su misura.</p>
+      <div class="filo" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <section id="atelier">
+    <div class="wrap">
+      <div class="titolo"><div class="etichetta">I · L'atelier</div><h2>Ogni sito è un racconto</h2></div>
+      <div class="racconto">
+        <p class="capolettera">Mirai, in giapponese, significa «futuro». È il nome di un piccolo atelier dove ogni sito nasce come un racconto: si ascolta chi lo abiterà, si scelgono le parole giuste, poi si dà forma a pagine chiare, leggere ed eleganti.</p>
+        <p>Qui scriverai chi sei, come hai iniziato e cosa ti piace creare. Bastano poche righe.</p>
+        <span class="segnaposto">Testo segnaposto: da scrivere insieme</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="metodo">
+    <div class="wrap">
+      <div class="titolo"><div class="etichetta">II · Il metodo</div><h2>Tre stelle per orientarsi</h2></div>
+      <div class="costellazioni">
+        <article class="carta"><div class="num">I</div><h3>Ascolto</h3><p>Si parte dalla tua storia: chi sei, a chi parli, cosa vuoi che resti a chi visita.</p></article>
+        <article class="carta"><div class="num">II</div><h3>Disegno</h3><p>Colori, caratteri e spazi scelti con cura, perché il sito ti somigli davvero.</p></article>
+        <article class="carta"><div class="num">III</div><h3>Cura</h3><p>Pubblicazione, lingue, piccole modifiche nel tempo: il sito cresce insieme a te.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="opere">
+    <div class="wrap">
+      <div class="titolo"><div class="etichetta">III · Lavori</div><h2>Dall'atelier</h2></div>
+      <div class="opera">
+        <div class="cornice"><div>LINK-ITALIA &amp; PARTNERS<small>WE BREAK THE LINK®</small></div></div>
+        <div>
+          <div class="etichetta">Sito istituzionale · 24 lingue</div>
+          <h3>Link Italia &amp; Partners</h3>
+          <p>Il sito di un'associazione che si occupa di formazione sul fenomeno LINK: nove pagine, ventiquattro lingue, gallerie video e percorsi di certificazione, in uno stile chiaro e caldo.</p>
+          <a class="bottone vuoto" href="../v2-corretta/">Visita il sito <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contatti" class="contatti">
+    <div class="wrap">
+      <div class="titolo"><div class="etichetta">IV · Contatti</div><h2>Scriviamo il prossimo capitolo</h2></div>
+      <p>Hai una storia da raccontare? Scrivimi e ne parliamo davanti a un caffè, anche virtuale.</p>
+      <a class="bottone" href="#contatti">Contattami <span aria-hidden="true">✦</span></a><br>
+      <span class="segnaposto">Segnaposto: aggiungere email o contatto</span>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="marchio">MIR<span>A</span>I</span>
+    <p>Atelier celeste di siti web · © 2026</p>
+  </div>
+</footer>
+
+<script>
+(function(){var c=document.querySelector('.cielo'),n=window.innerWidth<700?55:110,h='';
+for(var i=0;i<n;i++){var s=Math.random()<.12?3:2;h+='<i style="left:'+(Math.random()*100).toFixed(2)+'%;top:'+(Math.random()*100).toFixed(2)+'%;width:'+s+'px;height:'+s+'px;animation-delay:'+(Math.random()*5).toFixed(2)+'s;animation-duration:'+(3+Math.random()*5).toFixed(2)+'s"></i>';}
+c.innerHTML=h;})();
+</script>
+</body>
+</html>
