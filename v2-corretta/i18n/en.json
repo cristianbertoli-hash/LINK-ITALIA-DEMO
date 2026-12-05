@@ -312,5 +312,13 @@
  "gv09": "Close",
  "gv10": "Watch the video",
  "gv11": "This video cannot be played on this page.",
- "pv01": "<strong>YouTube videos.</strong> The Gallery page shows videos hosted on YouTube (Google Ireland Limited) in privacy-enhanced mode (youtube-nocookie.com). The video preview images are loaded from YouTube’s servers; the video itself loads only when you press play, and from then on YouTube may use cookies and collect data according to its own privacy policy: <a href=\"https://policies.google.com/privacy\" rel=\"noopener noreferrer\" target=\"_blank\">policies.google.com/privacy</a>."
+ "pv01": "<strong>YouTube videos.</strong> The Gallery page shows videos hosted on YouTube (Google Ireland Limited) in privacy-enhanced mode (youtube-nocookie.com). The video preview images are loaded from YouTube’s servers; the video itself loads only when you press play, and from then on YouTube may use cookies and collect data according to its own privacy policy: <a href=\"https://policies.google.com/privacy\" rel=\"noopener noreferrer\" target=\"_blank\">policies.google.com/privacy</a>.",
+ "rc01": "Awards",
+ "rc02": "Premio Pegaso Donna for Animals and the Environment",
+ "rc03": "Lecce, 18 May 2019 · 1st edition",
+ "rc04": "Presented to Francesca Sorcinelli during the 3rd edition of the Premio Pegaso per l'Ambiente, organised by ATA-PC Lecce under the patronage of the Apulia Region, the Province and the City of Lecce.",
+ "rc05": "View the poster",
+ "rc06": "Watch the video",
+ "rc07": "Poster of the 2019 Premio Pegaso per l'Ambiente",
+ "rc08": "Close"
 }
