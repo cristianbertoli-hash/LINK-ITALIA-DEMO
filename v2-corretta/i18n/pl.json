@@ -312,5 +312,13 @@
  "gv09": "Zamknij",
  "gv10": "Obejrzyj film",
  "gv11": "Tego filmu nie można odtworzyć na tej stronie.",
- "pv01": "<strong>Filmy YouTube.</strong> Strona Galeria wyświetla filmy hostowane w serwisie YouTube (Google Ireland Limited) w trybie rozszerzonej prywatności (youtube-nocookie.com). Obrazy podglądu filmów są ładowane z serwerów YouTube; sam film ładuje się dopiero po naciśnięciu przycisku odtwarzania i od tego momentu YouTube może używać plików cookie i zbierać dane zgodnie z własną polityką prywatności: <a href=\"https://policies.google.com/privacy\" rel=\"noopener noreferrer\" target=\"_blank\">policies.google.com/privacy</a>."
+ "pv01": "<strong>Filmy YouTube.</strong> Strona Galeria wyświetla filmy hostowane w serwisie YouTube (Google Ireland Limited) w trybie rozszerzonej prywatności (youtube-nocookie.com). Obrazy podglądu filmów są ładowane z serwerów YouTube; sam film ładuje się dopiero po naciśnięciu przycisku odtwarzania i od tego momentu YouTube może używać plików cookie i zbierać dane zgodnie z własną polityką prywatności: <a href=\"https://policies.google.com/privacy\" rel=\"noopener noreferrer\" target=\"_blank\">policies.google.com/privacy</a>.",
+ "rc01": "Wyróżnienia",
+ "rc02": "Premio Pegaso Donna za działania na rzecz zwierząt i środowiska",
+ "rc03": "Lecce, 18 maja 2019 · I edycja",
+ "rc04": "Wręczona Francesce Sorcinelli podczas III edycji Premio Pegaso per l'Ambiente, zorganizowanej przez ATA-PC Lecce pod patronatem Regionu Apulia, Prowincji i Gminy Lecce.",
+ "rc05": "Zobacz plakat",
+ "rc06": "Obejrzyj film",
+ "rc07": "Plakat Premio Pegaso per l'Ambiente 2019",
+ "rc08": "Zamknij"
 }

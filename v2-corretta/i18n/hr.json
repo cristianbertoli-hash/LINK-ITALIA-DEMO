@@ -312,5 +312,13 @@
  "gv09": "Zatvori",
  "gv10": "Pogledaj videozapis",
  "gv11": "Ovaj se videozapis ne može reproducirati na ovoj stranici.",
- "pv01": "<strong>YouTube videozapisi.</strong> Stranica Galerija prikazuje videozapise smještene na YouTubeu (Google Ireland Limited) u načinu poboljšane privatnosti (youtube-nocookie.com). Slike pregleda videozapisa učitavaju se s YouTubeovih poslužitelja; sam videozapis učitava se tek kad pritisnete reprodukciju, a od tog trenutka YouTube može upotrebljavati kolačiće i prikupljati podatke u skladu sa svojim pravilima o privatnosti: <a href=\"https://policies.google.com/privacy\" rel=\"noopener noreferrer\" target=\"_blank\">policies.google.com/privacy</a>."
+ "pv01": "<strong>YouTube videozapisi.</strong> Stranica Galerija prikazuje videozapise smještene na YouTubeu (Google Ireland Limited) u načinu poboljšane privatnosti (youtube-nocookie.com). Slike pregleda videozapisa učitavaju se s YouTubeovih poslužitelja; sam videozapis učitava se tek kad pritisnete reprodukciju, a od tog trenutka YouTube može upotrebljavati kolačiće i prikupljati podatke u skladu sa svojim pravilima o privatnosti: <a href=\"https://policies.google.com/privacy\" rel=\"noopener noreferrer\" target=\"_blank\">policies.google.com/privacy</a>.",
+ "rc01": "Priznanja",
+ "rc02": "Premio Pegaso Donna za životinje i okoliš",
+ "rc03": "Lecce, 18. svibnja 2019. · 1. izdanje",
+ "rc04": "Uručena Francesci Sorcinelli tijekom 3. izdanja nagrade Premio Pegaso per l'Ambiente, koje je organizirao ATA-PC Lecce pod pokroviteljstvom regije Apulije te pokrajine i grada Leccea.",
+ "rc05": "Pogledaj plakat",
+ "rc06": "Pogledaj video",
+ "rc07": "Plakat nagrade Premio Pegaso per l'Ambiente 2019",
+ "rc08": "Zatvori"
 }
