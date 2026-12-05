@@ -57,9 +57,13 @@ section{padding:6rem 0;border-top:1px solid rgba(230,201,143,.14)}
 .racconto p+p{margin-top:1.2rem}
 .racconto .capolettera::first-letter{font-family:var(--display);float:left;font-size:4.2rem;line-height:.8;padding:.35rem .6rem 0 0;color:var(--oro)}
 .racconto .capolettera{text-align:left}
+.chisono{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(2rem,5vw,4rem);align-items:center;max-width:62rem;margin:0 auto}
+.ritratto{margin:0;border:1px solid rgba(230,201,143,.35);padding:10px;background:rgba(14,19,48,.5)}
+.ritratto img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.chisono .racconto{text-align:left;margin:0}
 .segnaposto{display:inline-block;margin-top:2rem;font-family:var(--sans);font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;color:var(--nebbia);border:1px dashed rgba(170,176,212,.45);padding:.45rem .9rem;border-radius:2px}
-.costellazioni{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.6rem}
-.carta{position:relative;padding:2.4rem 2rem 2.2rem;background:linear-gradient(160deg,rgba(35,42,92,.75),rgba(14,19,48,.6));border:1px solid rgba(230,201,143,.22);border-radius:2px}
+.costellazioni{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.8rem,2vw,1.6rem)}
+.carta{position:relative;padding:clamp(1.4rem,3vw,2.4rem) clamp(1.1rem,2.5vw,2rem) clamp(1.4rem,3vw,2.2rem);background:linear-gradient(160deg,rgba(35,42,92,.75),rgba(14,19,48,.6));border:1px solid rgba(230,201,143,.22);border-radius:2px}
 .carta::before{content:"";position:absolute;inset:7px;border:1px solid rgba(230,201,143,.08);pointer-events:none}
 .carta .num{font-family:var(--display);font-size:2.4rem;color:var(--oro);line-height:1}
 .carta h3{font-family:var(--serif);font-weight:500;font-size:1.6rem;margin:.8rem 0 .5rem}
@@ -83,6 +87,11 @@ footer .marchio{display:block;margin-bottom:.8rem;font-size:1.3rem}
   nav ul{gap:1.1rem}
   nav ul li:nth-child(2){display:none}
   .opera{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .chisono{grid-template-columns:1fr}
+  .ritratto{max-width:340px;margin:0 auto}
+  .costellazioni{grid-template-columns:1fr}
   section{padding:4.5rem 0}
   .racconto .capolettera{text-align:left}
 }
@@ -118,10 +127,13 @@ footer .marchio{display:block;margin-bottom:.8rem;font-size:1.3rem}
   <section id="atelier">
     <div class="wrap">
       <div class="titolo"><div class="etichetta">I · L'atelier</div><h2>Ogni sito è un racconto</h2></div>
-      <div class="racconto">
-        <p class="capolettera">Mirai, in giapponese, significa «futuro». È il nome di un piccolo atelier dove ogni sito nasce come un racconto: si ascolta chi lo abiterà, si scelgono le parole giuste, poi si dà forma a pagine chiare, leggere ed eleganti.</p>
-        <p>Qui scriverai chi sei, come hai iniziato e cosa ti piace creare. Bastano poche righe.</p>
-        <span class="segnaposto">Testo segnaposto: da scrivere insieme</span>
+      <div class="chisono">
+        <figure class="ritratto"><img src="img/mirai-ritratto.webp" width="600" height="750" alt="Ritratto del fondatore di Mirai in un parco in autunno" loading="lazy"></figure>
+        <div class="racconto">
+          <p class="capolettera">Mirai, in giapponese, significa «futuro». È il mio atelier. Costruisco siti a mano, veloci e curati riga per riga, senza piattaforme da pagare ogni mese.</p>
+          <p>Seguo un progetto dall'idea alla messa online: testi, immagini, traduzioni in tutte le lingue europee, brochure, video e podcast con l'intelligenza artificiale.</p>
+          <p>Mi piace ascoltare chi ho davanti e trasformare la sua storia in una pagina che si legge volentieri.</p>
+        </div>
       </div>
     </div>
   </section>
