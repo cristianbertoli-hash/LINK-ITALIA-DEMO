@@ -58,8 +58,8 @@ section{padding:6rem 0;border-top:1px solid rgba(230,201,143,.14)}
 .racconto .capolettera::first-letter{font-family:var(--display);float:left;font-size:4.2rem;line-height:.8;padding:.35rem .6rem 0 0;color:var(--oro)}
 .racconto .capolettera{text-align:left}
 .segnaposto{display:inline-block;margin-top:2rem;font-family:var(--sans);font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;color:var(--nebbia);border:1px dashed rgba(170,176,212,.45);padding:.45rem .9rem;border-radius:2px}
-.costellazioni{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.6rem}
-.carta{position:relative;padding:2.4rem 2rem 2.2rem;background:linear-gradient(160deg,rgba(35,42,92,.75),rgba(14,19,48,.6));border:1px solid rgba(230,201,143,.22);border-radius:2px}
+.costellazioni{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.8rem,2vw,1.6rem)}
+.carta{position:relative;padding:clamp(1.4rem,3vw,2.4rem) clamp(1.1rem,2.5vw,2rem) clamp(1.4rem,3vw,2.2rem);background:linear-gradient(160deg,rgba(35,42,92,.75),rgba(14,19,48,.6));border:1px solid rgba(230,201,143,.22);border-radius:2px}
 .carta::before{content:"";position:absolute;inset:7px;border:1px solid rgba(230,201,143,.08);pointer-events:none}
 .carta .num{font-family:var(--display);font-size:2.4rem;color:var(--oro);line-height:1}
 .carta h3{font-family:var(--serif);font-weight:500;font-size:1.6rem;margin:.8rem 0 .5rem}
@@ -83,6 +83,9 @@ footer .marchio{display:block;margin-bottom:.8rem;font-size:1.3rem}
   nav ul{gap:1.1rem}
   nav ul li:nth-child(2){display:none}
   .opera{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .costellazioni{grid-template-columns:1fr}
   section{padding:4.5rem 0}
   .racconto .capolettera{text-align:left}
 }
