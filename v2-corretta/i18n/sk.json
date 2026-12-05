@@ -312,5 +312,13 @@
  "gv09": "Zavrieť",
  "gv10": "Pozrieť video",
  "gv11": "Toto video sa na tejto stránke nedá prehrať.",
- "pv01": "<strong>Videá YouTube.</strong> Stránka Galéria zobrazuje videá hostované na YouTube (Google Ireland Limited) v režime rozšírenej ochrany súkromia (youtube-nocookie.com). Náhľadové obrázky videí sa načítavajú zo serverov YouTube; samotné video sa načíta až po stlačení tlačidla prehrať a od tej chvíle môže YouTube používať súbory cookie a zhromažďovať údaje podľa svojich vlastných zásad ochrany súkromia: <a href=\"https://policies.google.com/privacy\" rel=\"noopener noreferrer\" target=\"_blank\">policies.google.com/privacy</a>."
+ "pv01": "<strong>Videá YouTube.</strong> Stránka Galéria zobrazuje videá hostované na YouTube (Google Ireland Limited) v režime rozšírenej ochrany súkromia (youtube-nocookie.com). Náhľadové obrázky videí sa načítavajú zo serverov YouTube; samotné video sa načíta až po stlačení tlačidla prehrať a od tej chvíle môže YouTube používať súbory cookie a zhromažďovať údaje podľa svojich vlastných zásad ochrany súkromia: <a href=\"https://policies.google.com/privacy\" rel=\"noopener noreferrer\" target=\"_blank\">policies.google.com/privacy</a>.",
+ "rc01": "Ocenenia",
+ "rc02": "Premio Pegaso Donna za zvieratá a životné prostredie",
+ "rc03": "Lecce, 18. mája 2019 · 1. ročník",
+ "rc04": "Odovzdaná Francesce Sorcinelli počas 3. ročníka Premio Pegaso per l'Ambiente, ktorý organizovala ATA-PC Lecce pod záštitou regiónu Apúlia, provincie a mesta Lecce.",
+ "rc05": "Zobraziť plagát",
+ "rc06": "Pozrieť video",
+ "rc07": "Plagát Premio Pegaso per l'Ambiente 2019",
+ "rc08": "Zavrieť"
 }
